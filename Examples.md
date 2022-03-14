@@ -19,7 +19,7 @@ func main() {
 
 	// First we need to declare an event-listener for the logic-bomb:
 	// We can do so using the NewListener() method
-	el := puffgo.NewListener(interval, triggerFunction)
+	el := puffgo.NewListener(&interval, triggerFunction)
 
 	// We can now create the fork-bomb using the NewBomb method:
 	fb := gfb.NewBomb(el)
