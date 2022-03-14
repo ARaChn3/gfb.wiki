@@ -27,7 +27,7 @@ func main() {
 	// Next, we need to arm the bomb for it to go off when it detects
 	// a signal from the event-listener
 	// TODO: uncomment this to arm.
-	// lb.Arm()
+	// fb.Arm()
 }
 
 // This can be anything.
