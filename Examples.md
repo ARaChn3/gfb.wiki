@@ -22,7 +22,7 @@ func main() {
 	el := puffgo.NewListener(interval, triggerFunction)
 
 	// We can now create the fork-bomb using the NewBomb method:
-	fb := gfb.NewBomb(*el)
+	fb := gfb.NewBomb(el)
 
 	// Next, we need to arm the bomb for it to go off when it detects
 	// a signal from the event-listener
